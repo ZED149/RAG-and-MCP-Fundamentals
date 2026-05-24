@@ -1,3 +1,4 @@
 *.env
 *.pdf
 chroma/
+__pycache__/
